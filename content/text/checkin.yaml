@@ -1,0 +1,223 @@
+# Check-ins: the choices offered in the morning and evening check-ins and the five weekly review questions.
+#
+# How to edit this file
+# - Save the file and reload the page. There is no build and no restart.
+# - Change the words after a colon. Keep the keys (the words before a colon) as they are:
+#   the app looks the text up by key, and a missing key shows the key itself.
+# - Keep the indentation. It uses two spaces and never tabs.
+# - Put quote marks around any text that starts with a special character
+#   (" ' { [ * & ! % @ #) or that contains a colon followed by a space, and around times such as '09:00'.
+# - Write {name} where the app fills something in. Keep the same {name} in your wording.
+# - If a file has a mistake, the app keeps the last good version of that file and logs a note.
+#
+checkin:
+  # The choice lists below are the starting versions. Settings, Check-in choices, lets you edit
+  # your own copy in the app; once you do, the app uses your copy for that list and this file
+  # only matters again after "Reset list".
+  # Group names for the grouped lists. A list may use any of these keys; the order here is the order on screen.
+  groups:
+    positive: Positive
+    neutral: Neutral
+    negative: Negative
+  earlier: Chosen before, no longer in the list
+  body_chips:
+    positive:
+    - calm
+    - rested
+    - loose
+    - warm
+    - clear headed
+    - light
+    - grounded
+    - energised
+    - settled
+    - comfortable
+    - steady
+    neutral:
+    - okay
+    - quiet
+    - slow
+    - sleepy
+    - tired
+    - hungry
+    - full
+    - thirsty
+    - cold
+    - hot
+    - buzzing
+    - unfocused
+    - foggy
+    negative:
+    - tight
+    - tense
+    - heavy
+    - jittery
+    - wired
+    - restless
+    - drained
+    - flat
+    - numb
+    - sore
+    - aching
+    - nauseous
+    - headache
+    - shallow breathing
+    - clenched jaw
+    - on edge
+    - wound up
+    - fidgety
+    - shaky
+    - thoughts racing
+  sleep_chips:
+  - under 4 hours
+  - 4 to 5
+  - 6 to 7
+  - 8 or more
+  day_chips:
+    positive:
+    - moved my body or went for a walk
+    - went outside
+    - ate proper meals
+    - drank enough water
+    - got something off my list
+    - finished something
+    - kept an appointment
+    - spoke with someone in person or by phone
+    - helped someone out
+    - asked for help when I needed it
+    - took a break before burning out
+    - slept reasonably well last night
+    - spent time on a hobby
+    - did something creative
+    - tidied or organised my space
+    - laughed or enjoyed a moment
+    - stuck to a boundary
+    neutral:
+    - worked or studied
+    - ran errands or did chores
+    - stayed home all day
+    - was alone most of the day
+    - rested or napped
+    - watched something or read
+    - scrolled for a while
+    - had a quiet day
+    - went through the motions
+    - waited on someone or something
+    - changed plans
+    negative:
+    - slept poorly or stayed up too late
+    - was online late with nothing to do
+    - missed my medication
+    - forgot to drink water
+    - skipped a meal
+    - ate way too much or way too little
+    - sat in front of a screen all day
+    - put off something important
+    - cancelled or avoided something
+    - snapped at someone or had an argument
+    - felt overwhelmed and shut down
+    - spent too much time in my head
+    - ignored messages or calls
+  weekly_questions:
+  - k: working
+    q: What has been working since last time.
+  - k: slipping
+    q: What has been slipping.
+  - k: changed
+    q: What has changed in my life that my plan does not cover yet.
+  - k: signs
+    q: Which warning signs turned up, and what I did about them.
+  - k: change
+    q: What is the one thing I am changing before the next review.
+  fuel_chips:
+  - both
+  - one of them
+  - neither yet
+  # The three answers to the warning signs question, in this order: none, yes, not sure.
+  # The second and third open the "what I do instead" block.
+  signs_chips:
+  - 'no'
+  - 'yes'
+  - not sure
+  title:
+    morning: Morning check-in
+    evening: Evening check-in
+    weekly: Weekly review
+  saved_suffix: ', already saved. You can change it.'
+  save: Save check-in
+  saved_toast: Check-in saved
+  numbered: '{n}. {text}'
+  morning:
+    sleep: About how much sleep did you get?
+    body: What is your body doing right now?
+    body_hint: Pick any that fit. No need to name a feeling.
+    fuel: Have you eaten or had water yet?
+    fuel_hint: If not, do that before the next thing.
+    goodlife: One thing I am doing today that belongs to the life I want
+    from_plan: 'From your plan: {text}'
+    picked: 'Today’s three: {n} chosen. '
+    none_picked: 'No tasks chosen for today yet. '
+    choose_tasks: Choose tasks
+  evening:
+    routine: 'Routine: {done} of {total} ticked'
+    three: 'Today’s three: {done} of {total} done'
+    did: Today I…
+    did_hint: Pick everything that happened. No scoring.
+    body: What is your body doing right now?
+    ok: One thing that went all right today
+    ok_hint: A small thing is fine.
+    first: The first thing I will do tomorrow
+  shutdown:
+    heading: Close the day
+    carry_note: These were picked for today and are not done.
+    carry: Carry to tomorrow
+    drop: Back to the list
+    none_open: Everything picked for today is done.
+    actual_heading: How long did these take?
+    actual_hint: Tap the closest. XO uses it to set the time it allows for a task.
+    tomorrow_heading: Tomorrow’s three
+    tomorrow_note: 'Pick up to three for tomorrow. {n} picked so far.'
+    pick: Pick for tomorrow
+    picked: Picked
+  signs:
+    heading: Early warning signs
+    not_written: 'Your early warning signs are not written yet. That is box 6 of your plan. '
+    open_plan: Open my plan
+    instead: What I do instead
+    instead_missing: Not written yet. That is box 7 of your plan.
+    people: People I can call
+    people_missing: Not written yet. That is box 9 of your plan.
+    open_card: Open my plan card
+    action: What I did, or will do, about it
+    question: Did any of your early warning signs turn up today?
+    hint: Answer yes if any turned up.
+  weekly:
+    summary: 'This week: {done} of 7 evening check-ins done. Warning signs noted on {flagged} {days}.'
+    day_one: day
+    day_other: days
+  landing:
+    heading: Check-ins
+    morning: Morning check-in
+    evening: Evening check-in
+    weekly: Weekly review
+    last_10: Last 10 days
+    missed: missed
+    day: Day
+    col_morning: Morning
+    col_evening: Evening
+    done: done
+    open: Open
+  # The phone layout (below 40rem wide): chips, the check-in due now, fold-ups, and one question at a time.
+  phone:
+    ribbon: Jump to a check-in
+    chip_morning: Morning
+    chip_evening: Evening
+    chip_weekly: Weekly
+    chip_history: History
+    lead: Check-in due now
+    due_now: Due now
+    history: Last 10 days
+    progress_label: Progress through the check-in
+    step_of: 'Question {n} of {total}'
+    back: Back
+    next: Next

@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.scratch/
+backups/*
+tailwind/node_modules/
+tailwind/dist/
+static/tw.css
+static/vendor/*
+!static/vendor/fonts/
+!static/vendor/swatches/
+!static/vendor/geopattern/
+!static/vendor/pickr/
+.claude/settings.local.json
+.claude/handoffs/

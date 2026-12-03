@@ -1,0 +1,207 @@
+# Lists: the Diary, Tasks, Routine, Bills and Duties screens.
+#
+# How to edit this file
+# - Save the file and reload the page. There is no build and no restart.
+# - Change the words after a colon. Keep the keys (the words before a colon) as they are:
+#   the app looks the text up by key, and a missing key shows the key itself.
+# - Keep the indentation. It uses two spaces and never tabs.
+# - Put quote marks around any text that starts with a special character
+#   (" ' { [ * & ! % @ #) or that contains a colon followed by a space, and around times such as '09:00'.
+# - Write {name} where the app fills something in. Keep the same {name} in your wording.
+# - If a file has a mistake, the app keeps the last good version of that file and logs a note.
+#
+lists:
+  shared:
+    add: Add
+    paid: Paid
+    court: Court
+    get_ready: 'get ready {time}'
+    leave: 'leave {time}'
+    start_with: 'Start with: {step}'
+    allow: 'allow {duration}'
+    done_aria: 'Done: {title}'
+    overdue_since: 'overdue since {day}'
+  diary:
+    heading: Diary
+    add: Add appointment
+    empty: No appointments ahead. Add the next one as soon as it is booked.
+    past: 'Past appointments ({count})'
+    actions: Appointment actions
+    to_calendar: Copy to Google Calendar
+    calendar_tip: Opens Google Calendar with this entry filled in
+    phone:
+      view_aria: Show the diary as
+      agenda: Agenda
+      week: Week
+      ribbon: Jump to a day
+      chip_today: Today
+      chip_tomorrow: Tomorrow
+      chip_week: This week
+      chip_later: Later
+      lead: Next appointment
+      fab: Add or copy an appointment
+      new_tab: New appointment
+      copy_tab: Copy
+  tasks:
+    heading: Tasks
+    add_placeholder: 'Add a task. Try: Call the bank friday !high 20m'
+    todays_three: Today’s three
+    pick_empty: Pick up to three.
+    due_week: Due this week
+    none_open: No open tasks.
+    done: 'Done ({count})'
+    due: 'due {when}'
+    pick: Pick
+    pick_aria: 'Pick {title} for today'
+    done_link: 'Done this week ({n})'
+    today: Today
+    view_aria: Show tasks as
+    views:
+      list: List
+      board: Board
+      table: Table
+      projects: Projects
+    no_project: No project
+    columns:
+      todo: To do
+      doing: Doing
+      done: Done
+    move:
+      start: Start
+      finish: Done
+      back: Back to To do
+      reopen: Reopen
+    column_empty: Nothing here.
+    priority_sr:
+      high: High priority
+      normal: Normal priority
+      low: Low priority
+    subtasks: '{done} of {total} subtasks'
+    has_notes: Notes
+    waiting: 'Waiting on {titles}'
+    tomorrow: Tomorrow
+    doing_heading: Doing
+    ready: Ready
+    waiting_heading: Waiting on another task
+    review: 'Time to review ({count})'
+    review_note: 'These have sat untouched for {days} days or more. Keep the ones that still matter and archive the rest.'
+    keep: Keep
+    archive: Archive
+    archived: 'Archived ({count})'
+    restore: Restore
+    preview: 'Reads as: {parts}'
+    filter:
+      all: All
+      anywhere: Anywhere
+      tags: Categories
+      focus: Focus
+      focus_any: Any
+      focus_low: Low
+      focus_medium: Some
+      focus_high: Full
+      places: Where
+      ready_only: Ready only
+      clear: Clear filters
+      hidden: '{count} hidden by the filters'
+    table:
+      done: Done
+      title: Task
+      priority: Priority
+      status: Status
+      due: Due
+      tags: Categories
+      energy: Focus
+      est: Guess
+      subtasks: Subtasks
+      sort: 'Sort by {column}'
+    manage: Categories and places
+    manage_tags: Categories
+    manage_places: Places
+    manage_add_tag: Add category
+    manage_add_place: Add place
+    manage_new: New name
+    manage_up: Move up
+    manage_down: Move down
+    manage_remove: Remove
+    row_menu: 'More actions for {title}'
+    screen_menu: More for tasks
+    manage_note: Removing one takes its label off every task.
+  routine:
+    heading: Routine
+    add: Add item
+    note: Each item reminds you at its time and waits on the Today screen for a tick. The dots show the last seven days.
+    reminder_off: Reminder off
+    ticked: 'Ticked {count} of the last 7 days'
+    empty: No routine yet. Add meals first.
+    phone:
+      ribbon: Jump to a part of the day
+      chip_morning: Morning
+      chip_afternoon: Afternoon
+      chip_evening: Evening
+      lead: Next routine item
+      next: Next up
+      all_done: Every routine item is ticked for today.
+      mark_done: 'Tick {name} for today'
+      fold_morning: Morning
+      fold_afternoon: Afternoon
+      fold_evening: Evening
+      fab: Add a routine item
+      new_tab: New routine item
+  bills:
+    heading: Bills
+    add: Add bill
+    due_next_30: due in the next 30 days
+    overdue_since: 'Overdue since {day}'
+    due: 'Due {when}'
+    paid_automatically: paid automatically
+    mark_paid: 'Mark {name} paid'
+    empty: No bills yet. Add the next one that arrives, with its due date.
+    phone:
+      ribbon: Filter bills
+      chip_week: Due this week
+      chip_month: Due this month
+      chip_hand: Paid by hand
+      chip_auto: Automatic
+      lead: Next bill
+      next: Next bill
+      filter_empty: No other bills match this filter.
+      fold_soon: Due soon
+      fold_later: Later
+      fold_paid: Paid recently
+      paid_on: 'Paid {day}'
+      fab: Add a bill or see totals
+      new_tab: New bill
+      totals_tab: Totals
+      total_7: Due in the next 7 days
+      total_30: Due in the next 30 days
+      total_hand: To pay by hand in the next 30 days
+  obligations:
+    heading: Duties
+    note: These are your own notes. Your bail undertaking, your reporting contact and your lawyer are the authority on what applies. When unsure, ask before you act.
+    court_heading: Court dates
+    court_add: Add court date
+    court_empty: No court dates entered. Add the next one with the court, the time and what to bring.
+    tasks_heading: To do for court
+    tasks_placeholder: Add a court task
+    tasks_empty: Nothing outstanding. Add anything your lawyer asks you for the moment they ask.
+    conditions_heading: My conditions
+    conditions_add: Add condition
+    conditions_empty: Copy each condition from your paperwork, one per entry, in words you would use yourself.
+    every_day: 'Every day, {time}'
+    every_weekday: 'Every {weekday}, {time}'
+    reports_heading: Reporting record
+    reports_add: Add record
+    reports_empty: Nothing recorded yet. Add a line each time you report something.
+    told: 'Told: {who}'
+    phone:
+      ribbon: Jump to a section
+      chip_court: Court dates
+      chip_tasks: To do for court
+      chip_conditions: Conditions
+      chip_reports: Reporting record
+      lead: Next court date
+      later: Later court dates
+      fab: Add a court date, condition or record
+      court_tab: Court date
+      condition_tab: Condition
+      record_tab: Record

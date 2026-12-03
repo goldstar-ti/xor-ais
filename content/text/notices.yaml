@@ -1,0 +1,46 @@
+# Notices: the messages that appear for a moment on screen (toasts) and the history of them kept on this device.
+#
+# How to edit this file
+# - Save the file and reload the page. There is no build and no restart.
+# - Change the words after a colon. Keep the keys (the words before a colon) as they are:
+#   the app looks the text up by key, and a missing key shows the key itself.
+# - Keep the indentation. It uses two spaces and never tabs.
+# - Put quote marks around any text that starts with a special character
+#   (a quote, a colon, a brace). Times such as '09:00' need quotes too.
+# - {name} marks a place where the app fills in a value. Leave it as it is.
+notices:
+  open: Messages
+  region: Messages
+  none: No messages yet.
+  close: Close this message
+  clear: Clear
+  clear_all: Clear all
+  cats:
+    saved: Saved
+    reminder: Reminder
+    checkin: Check-in
+    tasks: Tasks
+    canvas: Canvas
+    voice: Dictation
+    sync: Sync
+    general: Message
+  when_today: 'Today, {time}'
+  when_day: '{day}, {time}'
+  snooze: Snooze
+  snooze_15: For 15 minutes
+  snooze_60: For an hour
+  snooze_tomorrow: Until tomorrow morning
+  snooze_always: Always
+  mute_similar: Mute messages like this
+  mute_match: Messages containing
+  mute_for: For
+  mute_hour: An hour
+  mute_today: Today
+  mute_week: A week
+  mute_always: Always
+  muted: Muted
+  muted_list: Muted messages
+  muted_none: No muted messages.
+  unmute: Unmute
+  filter: Show
+  filter_all: Everything

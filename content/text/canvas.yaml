@@ -1,0 +1,690 @@
+# The widget canvas and tabs: canvas names, the canvas buttons, widget title bars and widget names.
+# Each screen of the app is also a widget; the names under widgets are their title bars. Shown on the Canvas screen.
+#
+# How to edit this file
+# - Save the file and reload the page. There is no build and no restart.
+# - Change the words after a colon. Keep the keys (the words before a colon) as they are:
+#   the app looks the text up by key, and a missing key shows the key itself.
+# - Keep the indentation. It uses two spaces and never tabs.
+# - Put quote marks around any text that starts with a special character
+#   (" ' { [ * & ! % @ #) or that contains a colon followed by a space, and around times such as '09:00'.
+# - Write {name} where the app fills something in. Keep the same {name} in your wording.
+# - If a file has a mistake, the app keeps the last good version of that file and logs a note.
+#
+canvas:
+  first_title: Main
+  untitled: New
+  tabs_aria: Canvases
+  board_aria: Widgets
+  empty: Empty. Add a widget.
+  icon_label: Icon
+  icon_none: No icon
+  icon_clear: No icon
+  icon_button: '{label}: {name}'
+  widgets_btn: Widgets
+  widgets_title: Widgets
+  widgets_note: Select widgets to show on this canvas.
+  widgets_search: Find a widget
+  widgets_none: No widget matches.
+  widgets_none_all: Remove all widgets.
+  widgets_none_done: All widgets are off. Undo puts them back.
+  add_another: Add another
+  add_another_for: Add another {name}
+  copies: '{n} on this canvas'
+  new: New canvas
+  new_title: New canvas
+  new_save: Create canvas
+  rename: Rename canvas
+  rename_title: Rename canvas
+  name_label: Canvas name
+  name_needed: Give the canvas a name.
+  tab_close: Close {name}
+  tabs_empty: No tabs are open.
+  w_move: 'Move or resize {name}: Alt and the arrow keys move it, add Shift to resize'
+  w_roll: Roll up
+  w_unroll: Roll down
+  w_close: Remove {name}
+  w_closed: '{name} is off the canvas. Add it again from Widgets.'
+  w_failed: This widget could not be shown.
+  failed: The canvas could not be loaded. Reload the page to try again.
+  w_more: More for {name}
+  w_moved: '{name} is now on {canvas}.'
+  m_refresh: Refresh
+  m_zoom: 'Zoom: this widget only'
+  m_focus: 'Focus: roll up the others'
+  m_fit: Fit to content
+  m_reset_size: Reset size
+  m_options: Options
+  opt_title: 'Options: {name}'
+  opt_name: Name
+  opt_name_hint: Leave empty to use the widget's own name.
+  opt_save: Save options
+  m_to_pane: Open in side tab
+  m_move_to: Move to canvas
+  leave_zoom: Leave zoom
+  leave_focus: Leave focus
+  fit_all: Fit all
+  reset_layout: Reset layout
+  starter: Starter layout
+  starter_default: Default
+  starter_bridge: Bridge (wide screens)
+  mode_label: Canvas view
+  mode_board: Board
+  mode_focus: Focus
+  rail_pane: Opens in the side pane
+  arrange: Arrange
+  arrange_done: Done arranging
+  arr_up: Move {name} up
+  arr_down: Move {name} down
+  arr_hide: Hide {name} on this phone
+  arr_show: Show
+  arr_show_for: Show {name}
+  arr_hidden: Hidden on this phone
+  phone_all_hidden: Every widget is hidden on this phone. Open Arrange to show them again.
+  float_label: Leave gaps between widgets
+  float_hint: Widgets stay where you drop them instead of moving up to fill the space.
+  code_label: Layout code
+  code_hint: Copy the code to keep this layout or use it on another device. Paste a code and choose Paste layout code to replace the widgets on this canvas.
+  code_copy: Copy layout code
+  code_paste: Paste layout code
+  code_copied: Layout code copied.
+  code_select: The code is selected. Copy it with your keyboard.
+  code_pasted: Layout pasted.
+  code_bad: That is not a layout code.
+  undo: Undo
+  undone: 'Undone: {what}.'
+  redo: Redo
+  redone: 'Redone: {what}.'
+  pane_aria: Side tabs
+  p_to_canvas: Move to canvas
+  change:
+    move: moving a widget
+    resize: resizing a widget
+    add: adding a widget
+    close: removing a widget
+    untick_all: taking every widget off
+    roll: rolling a widget up
+    unroll: rolling a widget down
+    fit: fitting a widget
+    fit_all: fitting all widgets
+    reset_size: resetting a widget's size
+    reset_layout: resetting the layout
+    paste_layout: pasting a layout
+    focus: focus
+    move_canvas: moving a widget to another canvas
+    to_pane: opening a widget in a side tab
+    options: changing a widget's options
+    shortcuts: editing shortcuts
+    clock_rows: editing clock lines
+  # The clock's line builder (static/js/formatbuilder.js). Each chip inserts a strftime(3) conversion.
+  fmt:
+    title: Time and date lines
+    pattern: Pattern
+    pattern_hint: For example %A %-d %B
+    sample: 'Shows: {text}'
+    sample_empty: Nothing yet
+    up: Move line up
+    down: Move line down
+    remove: Remove line
+    add: Add row
+    help: Help
+    reset: Use the default lines
+    palette: Elements to add
+    help_title: Pattern help
+    help_intro: 'Each line is written with codes that start with %. Anything else prints as typed. A code can take a flag after the %, and a width: %-d is the day with no padding, %_d pads with a space, %05Y pads with zeros to five characters, %^a prints in capitals.'
+    help_extras: 'XO adds three codes of its own: %Q is the quarter (1 to 4), %J is the days left in the year, %K is the whole weeks left in the year.'
+    help_flags: Flags
+    help_codes: Codes
+    groups:
+      day: Day
+      month: Month
+      year: Year
+      week: Week
+      time: Time
+      zone: Zone
+      ready: Ready made
+      text: Text
+    chips:
+      weekday: Weekday
+      short_weekday: Short weekday
+      day: Day
+      day2: Day (2 digits)
+      day_space: Day (space padded)
+      day_of_year: Day of the year
+      wd_mon: Weekday number (Mon 1)
+      wd_sun: Weekday number (Sun 0)
+      month: Month
+      short_month: Short month
+      month_num: Month number
+      month2: Month (2 digits)
+      year: Year
+      short_year: Short year
+      century: Century
+      iso_year: ISO year
+      quarter: Quarter
+      iso_week: ISO week
+      week_sun: Week (Sun start)
+      week_mon: Week (Mon start)
+      weeks_left: Weeks left
+      days_left: Days left
+      hour12: Hour (12)
+      hour12_2: Hour (12, 2 digits)
+      hour24: Hour (24)
+      hour24_nopad: Hour (24, no pad)
+      minute: Minute
+      second: Second
+      ampm_upper: AM/PM
+      ampm_lower: am/pm
+      epoch: Seconds since 1970
+      zone_name: Zone name
+      offset: Offset
+      iso_date: Year-month-day
+      us_date: Month/day/year
+      time24: Time (24-hour)
+      hhmm: Hour and minute
+      time12: Time (12-hour)
+      date_time: Date and time
+      date: Date
+      time: Time
+      space: Space
+      comma: Comma
+      colon: Colon
+      slash: Slash
+      hyphen: Hyphen
+      percent: Percent sign
+      newline: New line
+    flag_list:
+      - { c: '-', d: 'No padding: %-d prints 5, not 05.' }
+      - { c: '_', d: 'Pad with spaces: %_d prints " 5".' }
+      - { c: '0', d: 'Pad with zeros: %0e prints 05.' }
+      - { c: '^', d: 'Capitals: %^a prints MON.' }
+      - { c: '12', d: 'A width, such as %10A, pads to that many characters.' }
+    code_list:
+      - { c: '%a', d: 'Short weekday name (Mon).' }
+      - { c: '%A', d: 'Full weekday name (Monday).' }
+      - { c: '%b', d: 'Short month name (Nov).' }
+      - { c: '%B', d: 'Full month name (November).' }
+      - { c: '%c', d: 'Date and time (Mon 30 Nov 2026 1:05:09 pm).' }
+      - { c: '%C', d: 'Century, the year divided by 100 (20).' }
+      - { c: '%d', d: 'Day of the month, 01 to 31.' }
+      - { c: '%D', d: 'Month/day/year, the same as %m/%d/%y (11/30/26).' }
+      - { c: '%e', d: 'Day of the month, padded with a space ( 5).' }
+      - { c: '%F', d: 'Year-month-day, the same as %Y-%m-%d (2026-11-30).' }
+      - { c: '%g', d: 'ISO week-based year without the century (26).' }
+      - { c: '%G', d: 'ISO week-based year (2026).' }
+      - { c: '%h', d: 'The same as %b.' }
+      - { c: '%H', d: 'Hour on the 24-hour clock, 00 to 23.' }
+      - { c: '%I', d: 'Hour on the 12-hour clock, 01 to 12.' }
+      - { c: '%j', d: 'Day of the year, 001 to 366.' }
+      - { c: '%k', d: 'Hour on the 24-hour clock, padded with a space.' }
+      - { c: '%l', d: 'Hour on the 12-hour clock, padded with a space.' }
+      - { c: '%m', d: 'Month number, 01 to 12.' }
+      - { c: '%M', d: 'Minute, 00 to 59.' }
+      - { c: '%n', d: 'A new line.' }
+      - { c: '%p', d: 'AM or PM.' }
+      - { c: '%P', d: 'am or pm.' }
+      - { c: '%r', d: 'Time on the 12-hour clock (1:05:09 pm).' }
+      - { c: '%R', d: 'Hour and minute on the 24-hour clock, the same as %H:%M.' }
+      - { c: '%s', d: 'Seconds since 1 January 1970.' }
+      - { c: '%S', d: 'Second, 00 to 60.' }
+      - { c: '%t', d: 'A tab.' }
+      - { c: '%T', d: 'Time on the 24-hour clock, the same as %H:%M:%S.' }
+      - { c: '%u', d: 'Weekday number, 1 to 7, Monday is 1.' }
+      - { c: '%U', d: 'Week of the year, 00 to 53, weeks start on Sunday.' }
+      - { c: '%V', d: 'ISO week number, 01 to 53, weeks start on Monday.' }
+      - { c: '%w', d: 'Weekday number, 0 to 6, Sunday is 0.' }
+      - { c: '%W', d: 'Week of the year, 00 to 53, weeks start on Monday.' }
+      - { c: '%x', d: 'Date (30/11/26).' }
+      - { c: '%X', d: 'Time (1:05:09 pm).' }
+      - { c: '%y', d: 'Year without the century, 00 to 99.' }
+      - { c: '%Y', d: 'Year (2026).' }
+      - { c: '%z', d: 'Offset from UTC (+1100).' }
+      - { c: '%Z', d: 'Time zone name.' }
+      - { c: '%%', d: 'A percent sign.' }
+      - { c: '%Q', d: 'XO: the quarter, 1 to 4.' }
+      - { c: '%J', d: 'XO: days left in the year.' }
+      - { c: '%K', d: 'XO: whole weeks left in the year.' }
+  # Group headings in the Widgets list: add 'key: Heading' for each `group` a widget names in widgets.js.
+  groups:
+    screens: Screens
+    today: Today
+    time: Time and dates
+    lists: Lists
+    money: Money
+    checkins: Check-ins
+    plan: Plan and shortcuts
+    other: More
+  # Option labels, by widget: opts.<widget>.<option>, and for a choice opts.<widget>.<option>_<value>.
+  opts:
+    heading: Show the page heading
+    launcher:
+      show: Show
+      show_both: Icons and labels
+      show_icons: Icons only
+      show_labels: Labels only
+    clock:
+      face: Face
+      face_digital: Digital
+      face_analogue: Analogue
+      face_both: Both
+      dial: Dial
+      dial_ticks: Ticks
+      dial_minutes: Minute ticks
+      dial_numerals: Numbers
+      dial_roman: Roman numerals
+      dial_plain: Plain
+      hands: Hands
+      hands_classic: Classic
+      hands_slim: Slim
+      hands_block: Block
+      sweep: Smooth second hand
+      animate: Animate the hands
+      hour24: 24-hour time
+      f_quarter: Show the quarter
+      f_week: Show the week number
+      f_days_done: Show days done
+      f_weeks_done: Show weeks done
+      f_days_left: Show days left
+      f_weeks_left: Show weeks left
+      seconds: Show seconds
+      date: Show the date
+      greet: Show the greeting from Appearance
+      scale: Size
+      scale_s: Small
+      scale_m: Medium
+      scale_l: Large
+      scale_xl: Extra large
+    week:
+      from: Start on
+      from_today: Today
+      from_monday: Monday
+      days: Days shown
+      days_5: 5 days
+      days_7: 7 days
+      days_14: 14 days
+    month:
+      weekStart: Week starts on
+      weekStart_monday: Monday
+      weekStart_sunday: Sunday
+      detail: Show entries as
+      detail_dots: Dots
+      detail_titles: Titles
+    datecalc:
+      mode: Starts as
+      mode_between: Between two dates
+      mode_add: Add or take away
+      o_days: Show days
+      o_weeks: Show weeks and days
+      o_months: Show months and days
+      o_years: Show years
+      o_ymd: Show years, months and days
+      o_weekdays: Show weekdays
+    countdown:
+      what: Count down to
+      what_court: Court dates
+      what_appointments: All appointments
+      what_bills: Expenses
+      what_all: Appointments and bills
+    dayline:
+      past: Entries that have passed
+      past_show: Show as they are
+      past_fade: Fade
+      past_hide: Hide
+    coming:
+      ahead: How far ahead
+      ahead_7: 7 days
+      ahead_14: 14 days
+      ahead_30: 30 days
+      ahead_60: 60 days
+    tasks-list:
+      quick: Show the add box
+      review: Show review, Done and Archived
+    diary-list:
+      ahead: How far ahead
+      ahead_0: Everything
+      ahead_7: 7 days
+      ahead_14: 14 days
+      ahead_30: 30 days
+      ahead_90: 90 days
+    obligations-list:
+      part: Section
+      part_all: All four sections
+      part_court: Court dates
+      part_courtTasks: Court tasks
+      part_conditions: Conditions
+      part_reports: Reports to the officer
+    bills-list:
+      ahead: How far ahead
+      ahead_0: Everything
+      ahead_14: 14 days
+      ahead_30: 30 days
+      ahead_60: 60 days
+    now:
+      seconds: Show seconds
+    timer:
+      minutes: Length
+      minutes_5: 5 minutes
+      minutes_10: 10 minutes
+      minutes_15: 15 minutes
+      minutes_25: 25 minutes
+      minutes_45: 45 minutes
+      minutes_60: 60 minutes
+    boxes-to-write:
+      count: Boxes listed
+      count_5: '5'
+      count_10: '10'
+      count_0: All
+    money:
+      count: Expenses listed
+      count_3: '3'
+      count_5: '5'
+      count_10: '10'
+      count_20: '20'
+    checkins-week:
+      days: Days in the table
+      days_3: 3 days
+      days_7: 7 days
+      days_14: 14 days
+      days_28: 28 days
+    history:
+      type: Which check-ins
+      type_all: All check-ins
+      type_morning: Morning check-ins
+      type_evening: Evening check-ins
+      type_weekly: Weekly reviews
+      days: Period
+      days_3: 3 days
+      days_7: 7 days
+      days_14: 14 days
+      days_35: 35 days
+    body:
+      days: Period
+      days_3: 3 days
+      days_7: 7 days
+      days_14: 14 days
+  widgets:
+    today: Today
+    diary: Diary
+    tasks: Tasks
+    tasks-board: Task board
+    tasks-table: Task table
+    obligations: Duties
+    routine: Routine
+    bills: Expenses
+    checkin: Check-ins
+    checkin-morning: Morning check-in
+    checkin-evening: Evening check-in
+    checkin-weekly: Weekly review
+    plan: My plan
+    settings: Settings
+    appearance: Appearance
+    tracker: Tracker
+    notes: Notes
+    tracker-due: Tracker due
+    tracker-summary: Tracker summary
+    tracker-board: Tracker board
+    clock: Clock
+    datecalc: Date calculator
+    week: Week strip
+    month: Month calendar
+    countdown: Days until
+    next: Next up
+    dayline: The day
+    three: Today's three
+    coming: Coming up
+    line: Daily line
+    tasks-list: Task list
+    quick: Add a task
+    diary-list: Diary list
+    routine-list: Routine list
+    obligations-list: Duties list
+    bills-list: Expenses list
+    money: Money
+    checkins-week: Check-ins this week
+    history: Check-in answers
+    body: Body log
+    plancard: Plan card
+    nudge: Plan progress
+    launcher: Shortcuts
+    now: Now
+    routine-week: Routine this week
+    last-28: Last 28 days
+    four-weeks: Four weeks
+    timer: Timer
+    reports: Reports to the officer
+    next-court: Next court date
+    who-to-call: Who to call
+    next-30: Next 30 days
+    by-bill: By bill
+    add-bill: Add a bill
+    in-my-own-words: In my own words
+    yesterday-evening: Yesterday evening
+    weekly-checkin: Weekly check-in
+    write-next-box: Write the next box
+    boxes-to-write: Boxes still to write
+    scratch: Scratch pad
+    notices: Messages
+  # What each widget shows, one line each (for the widget picker and docs).
+  about:
+    clock: The time and the date, large.
+    datecalc: The gap between two dates, or a date a set time away.
+    week: Each day side by side with its appointments, bills and task due dates.
+    month: A month grid with appointments, court dates, bills and task due dates.
+    countdown: The number of days until each coming date, in order.
+    next: The next thing on the day line, or when to get ready and leave.
+    dayline: Routines, conditions, appointments and check-ins in time order, with Now marked.
+    three: The tasks you picked for today.
+    coming: Appointments, task due dates and bills ahead, soonest first.
+    line: One line for the day, from the built-in lines and your own.
+    tasks-list: The task lists, with the add box.
+    quick: The add box on its own.
+    diary-list: Appointments by day, with travel and getting-ready times.
+    routine-list: Each routine with its time and the last seven days of ticks.
+    obligations-list: Court dates, court tasks, conditions and reports. Choose one section or all four.
+    bills-list: Open bills, soonest first, with the total for the next 30 days.
+    money: Totals for bills overdue, due this week and due this month, paid by hand or automatically.
+    checkins-week: Start today's check-ins and see which days have one saved.
+    history: Your saved check-in answers, as you wrote and picked them.
+    body: What you picked for your body in each check-in, day by day.
+    plancard: 'Your plan card: warning signs, what you do instead, people and services.'
+    nudge: How many plan boxes are filled, and the next one to write.
+    launcher: Buttons for every add form and check-in.
+    now: The time, the date and the next seven days with a dot for each entry.
+    routine-week: Each routine with a dot for every day of this week you ticked it.
+    last-28: Morning and evening check-ins saved or not saved over the last 28 days.
+    four-weeks: The last four weeks of check-ins, a week to a row.
+    timer: A timer you start, pause and reset. It keeps no record and sends no notice.
+    reports: What you reported to your officer, newest first.
+    next-court: The next court date with the tasks you listed for court.
+    who-to-call: The people and numbers from your plan, as you wrote them.
+    next-30: Bills due in the next 30 days by date, each with a bar for its amount.
+    by-bill: Each open bill with its next due date and amount.
+    add-bill: One button to add a bill.
+    in-my-own-words: What you wrote in your plan, with what matters most to you first.
+    yesterday-evening: Your evening check-in answers from yesterday, to read.
+    weekly-checkin: Start the weekly review and see when you last did it.
+    write-next-box: The next empty box in your plan, with a button to open My plan.
+    boxes-to-write: The plan boxes that are still empty.
+    scratch: A text area for quick notes. It is saved as a note called Scratch pad.
+    notices: The messages from the app and your reminders, with clear, snooze and mute.
+  # Wording inside the widgets, by widget.
+  cw:
+    clock:
+      label: Clock
+      quarter: Quarter {n}
+      week: Week {n}
+      days_done: Day {n} of {total}
+      weeks_done: '{n} weeks done'
+      days_left: '{n} days left'
+      weeks_left: '{n} weeks left'
+      format: Edit time and date lines
+    week:
+      free: Nothing booked
+    month:
+      previous: Previous
+      this_month: This month
+      next: Next
+      count: '{n} entries'
+      more: '{n} more'
+      weekdays: [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
+    datecalc:
+      mode: Mode
+      between: Between two dates
+      addmode: Add or take away
+      from: From
+      to: To
+      start: Start date
+      direction: Add or take away
+      add: Add
+      take: Take away
+      n_years: Years
+      n_months: Months
+      n_weeks: Weeks
+      n_days: Days
+      end_day: Count the end day
+      copy: Copy
+      copied: Copied
+      copy_failed: The text could not be copied. Select it and copy it by hand.
+      pick: Pick a date to see the result.
+      days: Days
+      weeks: Weeks and days
+      months: Months and days
+      years: Years
+      ymd: Years, months and days
+      weekdays: Weekdays
+      result: Result
+      weekday: Weekday
+      weeks_value: '{w} {d}'
+      months_value: '{m} {d}'
+      years_value: '{n} years'
+      ymd_value: '{y}y {m}m {d}d'
+      unit_day: day
+      unit_days: days
+      unit_week: week
+      unit_weeks: weeks
+      unit_month: month
+      unit_months: months
+      unit_weekday: weekday
+      unit_weekdays: weekdays
+    countdown:
+      empty: No dates ahead.
+      day: day
+      days: days
+    diary:
+      add: Add appointment
+    routine:
+      add: Add routine
+    bills:
+      add: Add bill
+    money:
+      bills: '{n} bills'
+      bills_one: 1 bill
+      overdue: Overdue
+      week: Due in 7 days
+      month: Due in 30 days
+      manual: To pay by hand, 30 days
+      autopay: Paid automatically, 30 days
+    checkins:
+      done_today: '{title}, saved today'
+    history:
+      empty: No check-ins saved in this period.
+      fields:
+        sleep: Sleep
+        body: Body
+        fuel: Food and water
+        goodlife: For the life I want
+        did: Today I
+        ok: Went all right
+        first: First thing tomorrow
+        signs: Early warning signs
+        signsAction: What I did about it
+    body:
+      empty: No body answers saved in this period.
+    plancard:
+      open: Open
+    nudge:
+      complete: Every box in your plan has something in it.
+    now:
+      entries: '{n} entries'
+    routine-week:
+      ticked: '{n} of 7 days ticked'
+    last-28:
+      count: '{n} of 28'
+      row: '{title}: {n} of the last 28 days saved'
+      key: 'Filled means saved. Outlined means not saved. Dashed means today, not saved yet.'
+    four-weeks:
+      week: 'Week of {day}: {n} of 14 check-ins saved'
+      key: 'The top mark is the morning check-in, and the bottom mark is the evening one. Filled means saved.'
+    timer:
+      start: Start
+      pause: Pause
+      resume: Resume
+      reset: Reset
+      running: Running.
+      paused: Paused.
+      over: Time is up.
+    next-court:
+      empty: No court date ahead. Add the next one when you have it.
+      add: Add court date
+      todo: To do for court
+      todo_empty: Nothing to do for court.
+    who-to-call:
+      empty: Nobody is listed yet. Put names and numbers in My plan under My support team.
+      open: Open My plan
+    next-30:
+      empty: No bills due in the next 30 days.
+      total: due in the next 30 days, {n} in all
+    by-bill:
+      bill: Bill
+      due: Next due
+      amount: Amount
+    add-bill:
+      button: Add bill
+    own:
+      not_started: No plan version chosen yet.
+      empty: Nothing written in your plan yet.
+      open: Open My plan
+    yesterday-evening:
+      empty: No evening check-in saved for yesterday.
+      open: Write it now
+    weekly-checkin:
+      last: Last done {day}
+      never: Not done yet
+    write-next-box:
+      next: Next box
+      open: Open My plan
+    boxes:
+      complete: Every box in your plan has something in it.
+    boxes-to-write:
+      one: box still to write, of {total}
+      many: boxes still to write, of {total}
+      more: '{n} more'
+    scratch:
+      title: Scratch pad
+      label: Scratch pad text
+      placeholder: Jot something down.
+      saved: Saved as you type.
+    launcher:
+      appointment: Add appointment
+      court: Add court date
+      task: Add task
+      routine: Add routine
+      bill: Add bill
+      condition: Add condition
+      report: Add report
+      plan_card: My plan card
+      edit: Edit shortcuts
+      add: Add shortcut
+      reset: Use the default shortcuts
+      g_new: New
+      g_checkins: Check-ins
+      g_screens: Screens
+      g_other: Other
+      route_option: Go to a route
+      route: Route
+      up: Move up
+      down: Move down
+      remove: Remove
+      change_icon: Change icon
+      label: Label
+      action: Action

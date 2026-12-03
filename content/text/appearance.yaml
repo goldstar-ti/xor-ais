@@ -1,0 +1,805 @@
+# Appearance: wording for the Kit choice on the Appearance screen.
+#
+# How to edit this file
+# - Save the file and reload the page. There is no build and no restart.
+# - Change the words after a colon. Keep the keys (the words before a colon) as they are:
+#   the app looks the text up by key, and a missing key shows the key itself.
+# - Keep the indentation. It uses two spaces and never tabs.
+# - Put quote marks around any text that starts with a special character
+#   (" ' { [ * & ! % @ #) or that contains a colon followed by a space, and around times such as '09:00'.
+# - Write {name} where the app fills something in. Keep the same {name} in your wording.
+# - If a file has a mistake, the app keeps the last good version of that file and logs a note.
+#
+appearance:
+  kit:
+    title: Kit
+    label: Kit
+    hint: The buttons and fields used in forms and dialogs. XO is the original look. daisyUI and Web Awesome are alternatives. The choice stays on this device.
+    xo: XO
+    daisy: daisyUI
+    wa: Web Awesome
+  quick:
+    surprise: Surprise me
+    undo: Undo
+    all_options: All appearance options
+  heading: Appearance
+  tree:
+    label: Appearance sections
+    sections: Sections
+  banner: 'Showing and editing: {name} ({from} to {to}). Changes below apply to this scheduled look only.'
+  stop_editing: Stop editing
+  device_only: Your look is kept on this device only. Each device has its own.
+  preview:
+    aria: Preview
+    pop_out: Open the preview in its own window
+    pop_in: Put the preview back
+    popped: The preview is open in its own window.
+    next_head: Get ready in 40 min
+    next_title: Sample appointment
+    next_sub: '{time}, somewhere nearby'
+    breakfast: Breakfast
+    lunch: Lunch
+    done: Done
+    tick: Tick
+    now: Now
+    chosen: chosen
+    not_chosen: not chosen
+    other_choice: another choice
+    button: Button
+    body: Body text looks like this.
+    link: A link looks like this
+    money: '0123456789 $612.50'
+    tabs_aria: Preview sections
+    widgets: Widgets
+    pick_widget: Widget to show
+    resize: Drag to resize the preview
+    sections:
+      text: Text
+      controls: Buttons and fields
+      rows: Rows and status
+      today: Today
+      frames: Frames and bars
+      widgets: Widgets
+    samples:
+      code: 'bill = 42  # phone'
+      markdown: "### Walk to the shops\n\nTake the **long way** and pick up `milk`.\n\n- Milk\n- Bread\n\n> A quoted line."
+      save: Save
+      cancel: Cancel
+      delete: Delete
+      icon_button: Sample icon button
+      name: Walk to the shops
+      notes: Take the long way home.
+      select_label: Time of day
+      morning: Morning
+      afternoon: Afternoon
+      evening: Evening
+      check: Remind me the day before
+      toggle: Show on Today
+      seg_label: Show
+      day: Day
+      week: Week
+      month: Month
+      search: Find a task
+      stepper: Sample size
+      scale: Effort
+      tiny: Tiny
+      small: Small
+      medium: Medium
+      large: Large
+      huge: Huge
+      link_title: Phone bill
+      link_sub: Due on Friday
+      row_one: Pay the phone bill
+      row_late: Renew the licence
+      row_late_sub: 3 days late
+      tick: Mark as done
+      play: Start a sitting
+      tag_due: Due soon
+      tag_paid: Paid
+      progress: Boxes written
+      notice: Saved
+      callout: Read this first
+      nudge: One box is still empty.
+      nudge_link: Open the plan
+      guard: The tracker could not be reached. Try again soon.
+      figure_label: Done today
+      appt_title: Dentist
+      appt_edit: Edit
+      urgent_head: Leave now
+      urgent_title: Dentist
+      widget: Sample widget
+      widget_body: A widget looks like this.
+      widget_menu: Sample widget actions
+      tabs_label: Sample tabs
+      tab_one: First
+      tab_two: Second
+      popover_title: Sample popover
+      popover_body: A popover opens beside its button.
+      dialog_title: Sample dialog
+      dialog_body: A dialog asks one question.
+      sheet_title: Sample sheet
+      sheet_body: A sheet slides up on a phone.
+  blocks:
+    line: Daily line
+    next: Next up
+    three: Today’s three
+    day: The day
+    coming: Coming up
+    plan: Plan progress
+  choices:
+    mode: {auto: Auto, light: Light, dark: Dark}
+    corners: {square: Square, soft: Soft, round: Round, pill: Pill}
+    density: {compact: Compact, regular: Regular, roomy: Roomy}
+    rule: {fine: Fine, medium: Medium, heavy: Heavy}
+    texture: {none: None, grid: Grid paper, dots: Dots, ruled: Ruled, diagonal: Diagonal}
+    hero: {plain: Plain, banner: Banner, boxed: Boxed}
+    dayline: {line: Line, cards: Cards, rows: Rows}
+    loud: {quiet: Quiet, regular: Regular, loud: Loud}
+    line: {plain: Plain, quote: Pull-quote, hidden: Hidden}
+    figure: {plain: Plain, tint: Tint, accent: Accent, inset: Inset}
+    motion: {system: Follow device, reduce: Reduce, full: Full}
+    fluid: {'on': 'On', 'off': 'Off'}
+    todayColour: {module: Module colour, ink: Ink}
+    wChrome: {card: Card, outline: Outline, flat: Flat, stripe: Stripe}
+    wHead: {full: Full, slim: Slim, none: None}
+    wTitleFont: {head: Headings, body: Body, num: Numerals}
+    wInner: {hide: Hide, show: Show}
+  accent:
+    group: Accent colour
+    theme: Theme
+    hue: 'Accent hue {hue}'
+  my_themes:
+    heading: My themes
+    placeholder: Name for these colours
+    save: Save current colours
+    remove: Remove
+    need_name: Give the theme a name first.
+    saved: 'Saved “{name}”'
+    save_hint: Saves the colours, strength and every colour you set by hand.
+    apply: Apply
+    rename: Rename
+    export: Export
+    delete: Delete
+    actions: 'Actions for {name}'
+    tools: Export and import
+    export_all: Export all
+    copy_text: Copy as text
+    copied: Themes copied.
+    copy_failed: Select the text and copy it by hand.
+    import_file: Import from file
+    paste_heading: Paste a theme
+    paste_label: Theme text
+    import: Import
+    imported: '{added} imported, {skipped} skipped.'
+    import_bad: That file is not an XO colour theme.
+    hint: A theme keeps its colours, strength and every colour you set by hand. Export one to keep it or use it on another device.
+    none: You have no saved themes yet.
+    new_name: New name
+    name_aria: 'Name for {name}'
+    swatch: 'Colours of {name}'
+  scheduled:
+    heading: Scheduled looks
+    note: A scheduled look takes over between two times each day, for example a dimmer one late at night. It starts as a copy of what is on screen now; then you change it.
+    placeholder: Night
+    default_name: Scheduled
+    line: '{name}, {from} to {to}'
+    showing: showing now
+    edit: Edit
+    remove: Remove
+    name: Name
+    from: From
+    until: Until
+    add: Add scheduled look
+    need_times: Set a start and an end time that differ.
+    added: Added. You are now editing it.
+  side_bar:
+    show: 'Show {name}'
+    hint: Hidden screens still open from the bottom bar, the command palette and links. Reorder by dragging the handle or with the arrows. Appearance always stays in the side bar.
+  icons:
+    show: Show icons in the side bar and tabs
+    hint: Choose any Phosphor or Tabler icon for each screen. You can also right-click a screen in the side bar. Hold Shift when you right-click to get the browser's own menu.
+    change: 'Change the icon for {name}'
+    stroke: Line weight
+  behaviour:
+    heading: Behaviour
+    clock: Clock
+    clock_12: 12-hour (2:30 pm)
+    clock_24: 24-hour (14:30)
+    start: Opening screen
+    start_choices: {auto: Automatic, canvas: Canvas, today: Today}
+    start_hint: Used when the address has no screen. Automatic opens Today on a phone, and the Canvas on a wide window when you have one.
+    tabs_heading: Phone bottom bar
+    tabs_hint: Four sections, left to right. Everything else sits under More.
+    position: 'Position {n}'
+    blocks_heading: Today blocks
+    blocks_hint: Reorder by dragging the handle or with the arrows. Switch a block off to hide it. The daily line is shown or hidden under Layout.
+    line_aria: 'Daily line: set under Layout'
+    show_aria: 'Show {block}'
+    up: Up
+    down: Down
+    up_aria: 'Move {block} up'
+    down_aria: 'Move {block} down'
+    title_heading: Title and greeting
+    header_title: Header title
+    call_me: What XO calls you
+    call_me_placeholder: Captain
+    call_me_hint: Blank for no greeting.
+    pop: A small pop when I tick something
+  presets:
+    heading: Presets
+    reset: Reset everything
+    reset_armed: Tap again to reset
+    reset_done: Appearance reset.
+    hint: Surprise me changes theme, typefaces, shape and layout. It leaves text size, weight, spacing and mode alone. Your saved themes survive a reset.
+    code_heading: Look code
+    code_hint: This code is the look on screen now. Copy it to keep it, or to type it into another device.
+    code_aria: Look code
+    copy: Copy code
+    copied: Copied
+    copy_failed: Select the code and copy it by hand.
+    paste: Paste a look code
+    apply: Apply code
+    applied: Look applied
+    bad_code: That look code is incomplete. A full code starts with XO1-.
+  colour:
+    heading: Colour
+    theme: Theme
+    accent: Accent
+    theme_custom: Theme (custom colours showing)
+    strength: Colour strength
+    fine_tune: Fine-tune
+    paper_hue: Paper tint hue
+    paper_amount: Paper tint amount
+    accent_hue: Accent hue
+    accent_vivid: Accent vividness
+    attention_hue: Attention hue
+    attention_hint: Attention is the colour used for Now, overdue and leave-now. Text stays readable wherever the scales sit.
+  presets_scale:
+    theme: Theme
+    smaller: Smaller
+    standard: Standard
+    larger: Larger
+    largest: Largest
+  slider:
+    reset: Reset to the default
+    reset_label: Reset {label}
+    decrease: 'Decrease {name}'
+    increase: 'Increase {name}'
+    value: '{name} value'
+  type:
+    heading: Type
+    body: Body
+    headings: Headings
+    subheadings: Subheading font
+    subheadings_hint: Accordion titles, section headings and group names. Starts as the body font.
+    numerals: Numerals
+    same: Same as body
+    numerals_hint: Numerals covers the time column, the clock and amounts.
+    size: Text size
+    code: Code font
+    built_in: Built in
+    hint_variable: 'Weight: {min} to {max}, smooth.'
+    hint_static: 'Weight: {weights} only. The scale uses the nearest.'
+    axes:
+      wdth: Width
+      opsz: Optical size
+      slnt: Slant
+      ital: Italic
+      GRAD: Grade
+      CASL: Casual
+      CRSV: Cursive
+      MONO: Monospace
+      SOFT: Softness
+      WONK: Wonk
+      ROND: Roundness
+      SHRP: Sharpness
+      XTRA: Counter width
+      XOPQ: Thick stroke
+      YOPQ: Thin stroke
+      YTAS: Ascender height
+      YTDE: Descender depth
+      YTFI: Figure height
+      YTLC: Lowercase height
+      YTUC: Uppercase height
+      CTRS: Contrast
+      FLAR: Flare
+      VOLM: Volume
+    reset: Reset type
+  shape:
+    heading: Shape
+    corners: Corners
+    rule: Line weight
+    texture: Background texture
+    card_radius: Fields and cards
+    pill_radius: Buttons and chips
+    dialog_radius: Dialogs
+    round: Round
+    reset: Reset shape
+  layout:
+    heading: Layout
+    hero: Next-up block
+    dayline: Day line
+    loud: Heading loudness
+    line: Daily line
+  mode: Mode
+  view:
+    label: View
+    standard: Standard
+    advanced: Advanced
+    advanced_changed: 'Advanced ({n} changed)'
+    changed_tip: Advanced setting, changed
+    hint: Standard shows the everyday options. Advanced shows every setting.
+  display:
+    heading: Display
+    size: Size
+    size_hint: Sets the body text size. Every other kind of text scales from it.
+    compact: Compact
+    regular: Regular
+    comfortable: Comfortable
+    large: Large
+    custom: Custom
+    spacing: Spacing
+    chrome: Header and bar size
+    zoom: Zoom
+  text_styles:
+    heading: Text styles
+    hint: Each kind of text has its own size, weight, line spacing and letter spacing. Grey values follow the default.
+    all: All text
+    cols:
+      size: Size
+      weight: Weight
+      line: Line
+      letter: Letter
+    groups:
+      headlines: Headlines
+      headings: Headings
+      body: Body
+      small: Small
+      code: Code
+    roles:
+      display: Large headlines
+      page: Page titles
+      quote: Quoted line
+      figure: Figures
+      dialog: Dialog titles
+      section: Section titles
+      subhead: Subheadings
+      lead: Lead text
+      brand: App name
+      sub: Group names
+      body: Body text
+      large: Large text
+      label: Labels
+      control: Buttons
+      small: Notes and small text
+      small_btn: Small buttons
+      nav: Bottom tabs
+      tag: Tags
+      tiny: Tiny text
+      code: Code
+    row_reset: Reset
+    summary: '{size} px, {weight}, {line}, {letter}'
+    px: '{n} px'
+  colours:
+    heading: Colours
+    light: Light
+    dark: Dark
+    reset_one: Reset colour
+    reset_light: Reset light colours
+    reset_dark: Reset dark colours
+    hint: A colour set here replaces the theme's colour in that mode. Check that text stays readable.
+    token: Colour
+    tokens:
+      paper: Page background
+      surface: Fields and cards
+      ink: Text
+      muted: Quiet text
+      faint: Hints
+      line: Lines
+      leaf: Accent
+      leaf-ink: Text on accent
+      leaf-soft: Accent tint
+      ochre: Attention
+      ochre-soft: Attention tint
+      danger: Warning
+      c-top-bg: Header background
+      c-top-ink: Header text
+      c-side-bg: Side menu background
+      c-side-ink: Side menu text
+      c-side-on: Side menu current item
+      c-tabs-bg: Bottom tabs background
+      c-tabs-ink: Bottom tabs text
+      c-tabs-on: Bottom tabs current tab
+      c-primary-bg: Main button
+      c-primary-ink: Main button text
+      c-ghost-ink: Plain button text
+      c-ghost-border: Plain button border
+      c-danger-ink: Delete button text
+      c-chip-bg: Chip
+      c-chip-border: Chip border
+      c-chip-on-bg: Chosen chip
+      c-chip-on-ink: Chosen chip text
+      c-tone-good: Positive chip
+      c-tone-good-on: Chosen positive chip
+      c-tone-mid: Neutral chip
+      c-tone-mid-on: Chosen neutral chip
+      c-tone-bad: Negative chip
+      c-tone-bad-on: Chosen negative chip
+      c-tone-on-ink: Chosen tinted chip text
+      c-tag: Tag
+      c-field-bg: Field
+      c-field-border: Field border
+      c-field-focus: Field when typing
+      c-check: Ticks and sliders
+      c-sheet-bg: Dialog
+      c-backdrop: Behind a dialog
+      c-next-head: Next-up heading
+      c-urgent: Leave now
+      c-now: Now line
+      c-time: Times
+      c-done: Done
+      c-missed: Missed
+      c-appt: Appointment
+      c-row-link: Link rows
+      c-row-line: Row lines
+      c-late: Late
+      c-prio-high: High priority
+      c-prio-normal: Normal priority
+      c-prio-low: Low priority
+      c-nudge-bg: Nudge
+      c-guard-bg: Warning note
+      c-guard-rule: Warning note edge
+      c-reveal-bg: Opened detail
+      c-banner-bg: Banner
+      c-link: Links
+      c-focus: Focus ring
+      c-w-bg: Widget
+      c-w-title: Widget title
+      c-w-border: Widget edge
+      concept-today: Today colour
+      concept-diary: Diary colour
+      concept-tasks: Tasks colour
+      concept-notes: Notes colour
+      concept-obligations: Duties colour
+      concept-routine: Routine colour
+      concept-bills: Bills colour
+      concept-checkin: Check-ins colour
+      concept-plan: My plan colour
+      concept-tracker: Tracker colour
+      concept-canvas: Canvas colour
+      concept-appearance: Appearance colour
+      concept-settings: Settings colour
+  families:
+    heading: Theme families
+    hint: Every palette from NOBBIE, grouped by colour. Fine-tune any of them below.
+    hues:
+      Red: Reds and warm
+      Green: Greens and earth
+      Blue: Blues and cool
+  ident:
+    heading: Widget and tab colours
+    hint: Give a widget or canvas its own colour so you can spot it. These stay on this device.
+    widgets: Widgets
+    tabs: Canvas tabs
+    none: None
+    opacity: Opacity
+    title: Colour the title
+    no_tabs: No canvases yet.
+    reset: Reset widget and tab colours
+    name: Name
+    colour: Colour
+    pick: Choose a palette for {name}
+    pick_title: Palette for {name}
+    current: '{name}: {palette}'
+    load_failed: The palettes could not be loaded. Check your connection and try again.
+  fluid:
+    label: Grow text with the window
+    hint: On wide screens, text grows with the window, up to one and a half times the base size at 5K.
+  widgets_look:
+    chrome: Widget frame
+    head: Widget title bar
+    title_font: Widget title font
+    inner: Screen headings inside widgets
+    inner_hint: Hide removes a screen's own heading inside a widget when it repeats the widget's name.
+    scale: Widget text size
+    gap: Space between widgets
+  tips:
+    label: Tooltips
+    rich: Rich
+    plain: Plain
+    hint: Rich tooltips show the name in bold, a line of help and the key, if there is one.
+  toast_at:
+    label: Where messages appear
+    top-left: Top left
+    top-center: Top middle
+    top-right: Top right
+    middle-left: Middle left
+    middle-center: Centre
+    middle-right: Middle right
+    bottom-left: Bottom left
+    bottom-center: Bottom middle
+    bottom-right: Bottom right
+  messages:
+    w: Width
+    fs: Text size
+    op: Opacity
+    bg: '{kind}: background'
+    ink: '{kind}: text colour'
+    theme: The theme
+    clear: Use the theme colour
+    icon: '{cat}: icon'
+    sample: Show sample messages
+    sample_text: 'Sample message: {kind}'
+    kinds:
+      info: Information
+      done: Success
+      warn: Warning
+      bad: Error
+    cats:
+      saved: Saved
+      reminder: Reminders
+      checkin: Check-ins
+      tasks: Tasks
+      canvas: Canvas
+      voice: Dictation
+      sync: Sync
+      general: General
+      bad: Errors
+  motion:
+    label: Motion
+    hint: Follow device uses your device's reduce-motion setting. Reduce turns every animation off. Full keeps them on.
+  pattern:
+    label: Pattern
+    kind: Pattern style
+    swatch: Pattern colour
+    accent: Accent
+    pick: Choose a colour
+    strength: Strength
+    shuffle: Shuffle
+    hint: A generated pattern drawn faintly behind the page and the canvas. It stays on this device. If you also choose a background texture, the pattern is shown instead.
+    kinds:
+      none: None
+      auto: Automatic
+      octogons: Octagons
+      overlappingCircles: Overlapping circles
+      plusSigns: Plus signs
+      xes: Crosses
+      sineWaves: Sine waves
+      hexagons: Hexagons
+      overlappingRings: Overlapping rings
+      plaid: Plaid
+      triangles: Triangles
+      squares: Squares
+      concentricCircles: Concentric circles
+      diamonds: Diamonds
+      tessellation: Tessellation
+      nestedSquares: Nested squares
+      mosaicSquares: Mosaic squares
+      chevrons: Chevrons
+  glass:
+    heading: Glass
+    alpha: Transparency
+    blur: Blur
+    hint: The page shows through the header, bars and dialogs.
+  pop:
+    bg: Popover background
+    ink: Popover text
+    op: Popover opacity
+    theme: The theme
+    clear: Use the theme colour
+  mark:
+    sample: Sample
+    shape: Shape
+    size: Size
+    pad: Padding
+    outline: Outline
+    bg: Background
+    ink: Text
+    outlineColour: Outline colour
+    shadowColour: Shadow colour
+    shadow: Shadow
+    inner: Inner shadow
+    theme: The theme
+    clear: Use the theme colour
+    hint: The font and weight are under Text, App name.
+    shapes: {none: None, rounded: Rounded, pill: Pill, circle: Circle, square: Square, hexagon: Hexagon, shield: Shield}
+    shadows: {none: None, soft: Soft, hard: Hard, glow: Glow}
+  chips:
+    style: Chip style
+    style_soft: Soft tag
+    style_dot: Dot tag
+    style_underline: Underline
+    style_pill: Small pill
+    hint_soft: A light tint with small corners. A tick marks the chosen ones.
+    hint_dot: A dashed outline with a coloured dot.
+    hint_underline: Plain text with a line under it.
+    hint_pill: A small rounded tint.
+    sample_tag: Home
+    sample_place: Office
+    sample_focus: Calm
+    colour: Colourful chips
+    colour_hint: Each kind of chip gets its own colour, with lighter and darker tints side by side. Works with Colourful mode on or off.
+  figure:
+    heading: Figures
+    label: Figure style
+    size: Figure size
+    corners: Corners
+    pad: Padding
+    border: Outline
+    bg: Background
+    ink: Text colour
+    align: Line up
+    label_pos: Label
+    theme: The theme
+    clear: Use the theme colour
+    options:
+      align: {start: Start, center: Centre, end: End}
+      label: {below: Below, above: Above}
+  modules:
+    hint: A module that is switched off is hidden everywhere and sends no reminders. Its data is kept, and switching it on brings everything back. This applies on every device.
+    core: Always on.
+    tint: A colour for each module
+    tint_hint: Each module gets its own colour for icons, buttons, chips and the Next up card. Overdue items stay in the attention colour. When this is off, everything uses the accent colour.
+    today_colour: Today colour
+    today_colour_hint: Module colour gives Today and the Canvas their own indigo. Ink uses the theme's text colour instead.
+    colour: Colour
+    functions:
+      today.line:
+        name: Daily line
+        hint: The line of text at the top of Today.
+      today.next:
+        name: Next up
+        hint: The next thing to get ready for or leave for.
+      today.three:
+        name: Today's three
+        hint: The tasks you picked for the day. Picking is under Tasks.
+      today.day:
+        name: The day
+        hint: Your routine, duties, appointments and check-ins in time order.
+      today.coming:
+        name: Coming up
+        hint: Appointments, bills, tasks and tracker items due in the next week.
+      today.plan:
+        name: My plan nudge
+        hint: A reminder to finish your plan.
+      tasks.three:
+        name: Today's three
+        hint: Pick up to three tasks for the day, on Tasks, Today and in the evening check-in.
+      tasks.board:
+        name: Board view
+        hint: Tasks as To do, Doing and Done columns, and the Task board widget.
+      tasks.table:
+        name: Table view
+        hint: Tasks as a sortable table, and the Task table widget.
+      tasks.subtasks:
+        name: Subtasks
+        hint: A checklist inside a task.
+      tasks.repeats:
+        name: Repeating tasks
+        hint: A task that adds its next one when you finish it.
+      tasks.dependencies:
+        name: Blocked by
+        hint: Mark a task as waiting on others, with a Waiting list and a ready-only filter.
+      tasks.timeblocks:
+        name: Time blocks
+        hint: A time to do a task, shown on Today with its reminder.
+      tasks.stale:
+        name: Stale review
+        hint: A list of tasks left untouched, to keep or archive.
+      tasks.closeday:
+        name: Close the day
+        hint: The evening check-in step that carries tasks over to tomorrow.
+  groups:
+    theme: Colour
+    text: Text
+    layout: Layout
+    effects: Effects
+    modules: Modules
+    screens: Screens
+    share: Share and reset
+  search:
+    label: Find a setting
+    placeholder: Find a setting
+    results: Settings that match
+    none: Nothing matches.
+  colour_groups:
+    page: Page
+    accent: Accent and attention
+    bars: Header and bars
+    buttons: Buttons
+    chips: Chips and tags
+    fields: Fields
+    dialogs: Dialogs
+    today: Today
+    lists: Lists
+    priority: Priority
+    notes: Notes and banners
+    links: Links and focus
+    widgets: Widgets
+  acc:
+    families: Theme families
+    fine_tune: Strength and fine-tune
+    my_themes: My themes
+    colours_prefix: 'Colours: {group}'
+    concepts: Module colours
+    scheduled: Scheduled looks
+    colourful: Colourful mode
+    fonts: Fonts
+    type: Text styles
+    spacing_size: Spacing and size
+    radius: Radius
+    lines_texture: Lines and texture
+    chips: Chips
+    today_layout: Today layout
+    glass: Glass
+    popovers: Popovers
+    messages: Messages
+    figures: Figures
+    wordmark: Wordmark
+    pattern: Background pattern
+    canvas_widgets: Canvas widgets
+    motion: Motion
+    side_bar: Side bar
+    bottom_tabs: Bottom tabs
+    icons: Icons
+    blocks: Today blocks
+    ident: Widget and tab colours
+    reset_one: 'Reset {name}'
+    changed: '{n} changed'
+  preview_label: Preview
+  reset_all_confirm: Reset every appearance setting on this device? Undo can bring it back.
+  colourful:
+    title: Colourful mode
+    'on': Colour by module
+    hint: Each part below takes its module's colour. Strength mixes the colour in, opacity sets how solid it is.
+    strength: Strength
+    opacity: Opacity
+    parts:
+      head: Widget title bars
+      border: Borders
+      stroke: Icons and lines
+      text: Headings
+      bg: Backgrounds
+  glass_toggle: Glass
+  glass_off: Glass is off.
+  hints:
+    corners:
+      square: Sharp corners everywhere.
+      soft: A small curve on cards and buttons.
+      round: Rounder cards, pill-shaped buttons.
+      pill: The roundest of all.
+    texture:
+      none: A plain page.
+      grid: Faint squares, like graph paper.
+      dots: Faint dots across the page.
+      ruled: Faint lines, like a notebook.
+      diagonal: Faint slanted lines.
+    hero:
+      plain: The next appointment sits on the page.
+      banner: The next appointment fills a coloured banner.
+      boxed: The next appointment sits in a box.
+    dayline:
+      line: Times down the left, one line each.
+      cards: Each item is its own card.
+      rows: Each item is a ruled row.
+    loud:
+      quiet: Headings stay small and calm.
+      regular: Headings at their usual size.
+      loud: Headings are big and bold.
+    line:
+      plain: The daily line shows as plain text.
+      quote: The daily line shows as a pull-quote.
+      hidden: The daily line is not shown.
+    figure:
+      plain: Figures with no background.
+      tint: Figures on a soft tint.
+      accent: Figures on the accent colour.
+      inset: Figures in an outlined tile.
+    kit:
+      xo: The original look.
+      daisy: daisyUI buttons and fields.
+      wa: Web Awesome buttons and fields.
+  share:
+    surprise_hint: Surprise me changes theme, typefaces, shape and layout. It leaves text size, weight, spacing and mode alone.
+    reset_all: Reset everything
+    reset_cancel: Cancel

@@ -1,0 +1,107 @@
+# Today: the Today screen, including the daily lines (one is picked for each day).
+#
+# How to edit this file
+# - Save the file and reload the page. There is no build and no restart.
+# - Change the words after a colon. Keep the keys (the words before a colon) as they are:
+#   the app looks the text up by key, and a missing key shows the key itself.
+# - Keep the indentation. It uses two spaces and never tabs.
+# - Put quote marks around any text that starts with a special character
+#   (" ' { [ * & ! % @ #) or that contains a colon followed by a space, and around times such as '09:00'.
+# - Write {name} where the app fills something in. Keep the same {name} in your wording.
+# - If a file has a mistake, the app keeps the last good version of that file and logs a note.
+#
+today:
+  matters_label: What matters most
+  next_up: Next
+  done: Done
+  missed_line: Skip the guilt. Pick up where you left off today.
+  notify_body: Reminders only reach this phone once notifications are on.
+  notify_on: Turn on notifications
+  offline: No connection. Read-only, no saving until I'm back online.
+  greeting:
+    morning: 'Morning, {name}.'
+    afternoon: 'Afternoon, {name}.'
+    evening: 'Evening, {name}.'
+  entries:
+    morning_checkin: Morning check-in
+    evening_checkin: Evening check-in
+    weekly_review: Weekly review
+  next:
+    leave_now: Leave now
+    leave_in: 'Leave in {duration}'
+    starts_in: 'Starts in {duration}'
+    get_ready_in: 'Get ready in {duration}'
+    at: 'at {time}'
+    nothing_timed: Nothing else timed today
+    next_appt: 'Next: {title}'
+  nudge:
+    not_started: Begin my plan with just one box.
+    progress: 'My plan: {filled} of {total} boxes written. Next box: “{question}”'
+    open: Open my plan
+  tick:
+    edit: Edit
+    edit_aria: 'Edit {label}'
+    start_morning: Start morning check-in
+    start_evening: Start evening check-in
+    start_weekly: Start weekly review
+  phone:
+    ribbon: Jump to a section
+    plan_heading: My plan
+    ribbon_day: The day
+    ribbon_three: Today’s three
+    ribbon_coming: Upcoming
+    ribbon_plan: My plan
+  sheet:
+    fab: Add or check in
+    add_tab: Add
+    checkin_tab: Check in
+    add_task: New task
+    add_appointment: New appointment
+    add_bill: New expense
+    add_routine: New routine item
+  three:
+    heading: Today’s three
+    all_tasks: All tasks
+    empty_lead: Nothing chosen yet.
+    choose: Choose up to three tasks
+    empty_tail: for today.
+    needs: 'Needs about {duration}'
+    over: 'Not enough time. You have {duration} left before your evening check-in.'
+    done: done
+  day:
+    heading: The day
+    edit_routine: Edit routine
+    now: Now
+  coming:
+    heading: Upcoming
+    empty: Nothing due in the next week.
+    court: Court
+    appointment: Appointment
+    task_due: Task due
+    tracker: 'Tracker {ref}'
+    bill: Expense
+    bill_auto: Expense, automatic
+    mark_paid: 'Mark {name} paid'
+  lines:
+  - One thing at a time. The next thing is enough.
+  - You do not have to catch the first link. Catching any link early still steers you back.
+  - Eat something before you decide anything.
+  - Showing up to today’s appointments counts.
+  - Call or message someone early, before things build up.
+  - Done roughly is still done.
+  - Do the small version.
+  - You have kept going through harder days than this one.
+  - Let someone you trust hear from you today.
+  - Rest counts as doing something.
+  - The plan works when it is used, even badly.
+  - Notice what is happening first. Then pick your next step.
+  - Better late than never. Go anyway.
+  - Today only needs three things from you.
+  - Drink some water. Then look at the list.
+  - After a rough hour, check what your body needs first.
+  - A missed day is a reason to restart today, from here.
+  - You can do the first two minutes of almost anything.
+  - Saying it awkwardly is better than not saying it.
+  - A low number is not a verdict on you.
+  - Notice it sooner, and come back to your plan.
+  - Ask instead of guessing.
